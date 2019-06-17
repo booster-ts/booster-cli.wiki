@@ -3,7 +3,7 @@
 You can install the CLI with npm
 
 ```sh
-$ npm i -g @booster-ts/booster-cli
+$ npm i -g @booster-ts/cli
 ```
 
 Once installed you can create your first project
